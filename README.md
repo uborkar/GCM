@@ -82,4 +82,4 @@ Welcome to the MERN Grocery Shop Project! This project is built using the MERN (
 - 💌 **Nodemailer**: A library for sending email.
 - ☁️ **Cloudinary**: A cloud-based image and video management service.
 
-Happy coding! 👩‍💻👨‍💻
+Happy Devlopemt!
